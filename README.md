@@ -1,4 +1,6 @@
-# girlworld-font
+# KV Girlworld
+
+<img width="397" height="538" alt="Sample image" src="https://github.com/user-attachments/assets/7dbf6132-0f4f-4676-9323-f067aa18f0f4" />
 
 A retro display font.
 
