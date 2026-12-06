@@ -13,11 +13,11 @@ Made by glitterphonia.
 
 ## FAQ
 
-**Q: does this font have anything to do with charli XCX?**
+**Q: does this font have anything to do with charli XCX?**  
 A: no this is an unofficial fan project and is not affiliated with, endorsed by, or sponsored by her, her label, or her team
 
-**Q: Okay but why do some of the alternates look suspiciously similar to her logo?**
+**Q: Okay but why do some of the alternates look suspiciously similar to her logo?**  
 A: it's a fan-made recreation of the xcx world letters , an archival design project for the pc music community. the original trademark belongs to charli XCX :)
 
-**Q: What does the "KV" in the filename stand for?**
+**Q: What does the "KV" in the filename stand for?**  
 A: me
