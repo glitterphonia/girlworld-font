@@ -6,7 +6,8 @@ a bold display font
 
 you can type the backtick character after some letters to get alternates
 
-made with <3 by glitterphonia
+made with <3 by glitterphonia 
+NO ai was used in this project
 
 This font is licensed under the SIL Open Font License, Version 1.1 (see OFL.txt). It is free for personal and commercial use.
 This is an unofficial, fan-made recreation. It is not affiliated with, endorsed by, or sponsored by Charli XCX, Atlantic Records, or their representatives. The original "XCX" logos and trademarks belong entirely to them. The creator of this font claims no ownership over the original logo or trademark.
@@ -21,3 +22,6 @@ A: it's a fan-made recreation of the xcx world letters , an archival design proj
 
 **Q: what does the "KV" in the font's name stand for?**<br>
 A: me
+
+##Q: was any AI used in this project?**<br>
+A: NO
